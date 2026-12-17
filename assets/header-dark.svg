@@ -4,11 +4,52 @@
     <clipPath id="card-clip-dark">
       <rect x="0.5" y="0.5" width="839" height="231" rx="8" />
     </clipPath>
+    <style>
+      @keyframes editorial-reveal {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes line-draw {
+        from { stroke-dashoffset: 840; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes dot-breath {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.42; }
+      }
+      @keyframes reticle-trace {
+        0% { stroke-dashoffset: 0; }
+        50% { stroke-dashoffset: 69.12; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .enter-1 { animation: editorial-reveal 500ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .enter-2 { animation: editorial-reveal 500ms cubic-bezier(0.22, 1, 0.36, 1) 70ms both; }
+      .enter-3 { animation: editorial-reveal 500ms cubic-bezier(0.22, 1, 0.36, 1) 140ms both; }
+      .top-progress {
+        stroke-dasharray: 840;
+        animation: line-draw 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      }
+      .dot-breath { animation: dot-breath 5s ease-in-out infinite; }
+      .reticle-ring {
+        stroke-dasharray: 69.12;
+        animation: reticle-trace 9s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+          stroke-dashoffset: 0 !important;
+        }
+      }
+    </style>
   </defs>
 
   <rect x="0.5" y="0.5" width="839" height="231" rx="8" fill="#0e0f0e" />
   <g clip-path="url(#card-clip-dark)">
     <rect x="0" y="186" width="840" height="46" fill="#161816" />
+    <line class="top-progress" x1="0" y1="1.2" x2="840" y2="1.2" stroke="#d96b43" stroke-width="2" />
   </g>
   <rect x="0.5" y="0.5" width="839" height="231" rx="8" fill="none" stroke="#242624" stroke-width="1" />
 
@@ -16,31 +57,37 @@
   <line x1="1" y1="186" x2="839" y2="186" stroke="#242624" stroke-width="1" />
   <line x1="612" y1="62" x2="612" y2="170" stroke="#242624" stroke-width="1" />
 
-  <circle cx="40" cy="25.5" r="3" fill="#d96b43" />
+  <circle class="dot-breath" cx="40" cy="25.5" r="3" fill="#d96b43" />
   <text x="52" y="29" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.4" fill="#868a83">01 · PERFIL · UBERABA, MG</text>
   <text x="804" y="29" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.4" fill="#868a83">FRONT-END JÚNIOR · @P3DRO236</text>
 
-  <text x="36" y="88" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="33" font-weight="400" letter-spacing="-0.6" fill="#ecece7">Pedro Henrique Gonçalves</text>
-  <text x="36" y="122" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="20" font-weight="400" letter-spacing="-0.2" fill="#ecece7">Construo interfaces web com <tspan font-style="italic" fill="#d96b43">React</tspan>.</text>
-  <text x="36" y="154" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#a8aba5">ADS na Uniube · Suporte de TI · Tailwind CSS, Node.js e PostgreSQL</text>
+  <g class="enter-1">
+    <text x="36" y="88" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="33" font-weight="400" letter-spacing="-0.6" fill="#ecece7">Pedro Henrique Gonçalves</text>
+  </g>
+  <g class="enter-2">
+    <text x="36" y="122" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="20" font-weight="400" letter-spacing="-0.2" fill="#ecece7">Construo interfaces web com <tspan font-style="italic" fill="#d96b43">React</tspan>.</text>
+    <text x="36" y="154" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#a8aba5">ADS na Uniube · Suporte de TI · Tailwind CSS, Node.js e PostgreSQL</text>
+  </g>
 
-  <text x="634" y="96" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="42" font-weight="300" letter-spacing="-1.2" fill="#ecece7" fill-opacity="0.16">01</text>
-  <line x1="780" y1="60" x2="780" y2="104" stroke="#d96b43" stroke-opacity="0.65" stroke-width="1" />
-  <line x1="758" y1="82" x2="802" y2="82" stroke="#d96b43" stroke-opacity="0.65" stroke-width="1" />
-  <circle cx="780" cy="82" r="11" fill="none" stroke="#d96b43" stroke-opacity="0.65" stroke-width="1" />
-  <circle cx="780" cy="82" r="2" fill="#d96b43" />
+  <g class="enter-3">
+    <text x="634" y="96" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="42" font-weight="300" letter-spacing="-1.2" fill="#ecece7" fill-opacity="0.16">01</text>
+    <line x1="780" y1="60" x2="780" y2="104" stroke="#d96b43" stroke-opacity="0.65" stroke-width="1" />
+    <line x1="758" y1="82" x2="802" y2="82" stroke="#d96b43" stroke-opacity="0.65" stroke-width="1" />
+    <circle class="reticle-ring" cx="780" cy="82" r="11" fill="none" stroke="#d96b43" stroke-opacity="0.72" stroke-width="1" />
+    <circle class="dot-breath" cx="780" cy="82" r="2" fill="#d96b43" />
 
-  <line x1="634" y1="114" x2="804" y2="114" stroke="#242624" stroke-width="1" />
+    <line x1="634" y1="114" x2="804" y2="114" stroke="#242624" stroke-width="1" />
 
-  <text x="634" y="132" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="400" letter-spacing="0.6" fill="#868a83">OBJETIVO</text>
-  <text x="804" y="132" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#ecece7">Front-end Jr</text>
+    <text x="634" y="132" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="400" letter-spacing="0.6" fill="#868a83">OBJETIVO</text>
+    <text x="804" y="132" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#ecece7">Front-end Jr</text>
 
-  <text x="634" y="150" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="400" letter-spacing="0.6" fill="#868a83">IDIOMAS</text>
-  <text x="804" y="150" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#ecece7">PT · EN C1</text>
+    <text x="634" y="150" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="400" letter-spacing="0.6" fill="#868a83">IDIOMAS</text>
+    <text x="804" y="150" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#ecece7">PT · EN C1</text>
 
-  <text x="634" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="400" letter-spacing="0.6" fill="#868a83">PORTFÓLIO</text>
-  <text x="804" y="168" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#d96b43">p3dro236.dev</text>
+    <text x="634" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="400" letter-spacing="0.6" fill="#868a83">PORTFÓLIO</text>
+    <text x="804" y="168" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#d96b43">p3dro236.dev</text>
+  </g>
 
-  <text x="36" y="213" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.6"><tspan fill="#868a83">SITE NO AR · </tspan><tspan fill="#d96b43">https://p3dro236.dev</tspan></text>
+  <text x="36" y="213" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.6"><tspan fill="#868a83">SITE NO AR ·</tspan> <tspan fill="#d96b43">https://p3dro236.dev</tspan></text>
   <text x="804" y="213" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.6" fill="#868a83">4 PROJETOS REAIS · 7 DOMÍNIOS</text>
 </svg>

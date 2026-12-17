@@ -25,11 +25,17 @@ I am a junior front-end developer based in Uberaba, MG, Brazil. I study Systems 
   </a>
 </p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-about-light.svg" />
+  <img src="./assets/section-about-light.svg" alt="01 · About — I work in IT support and build for the web." width="100%" />
+</picture>
 
-## `01` About
-
-**I work in IT support and build for the web.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-pillars-en-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-pillars-en-light.svg" />
+  <img src="./assets/about-pillars-en-light.svg" alt="Three core engineering pillars: 01 Day-to-day problems (Bloco de Notas Vivo), 02 Accessibility and tests, 03 AI with process" width="100%" />
+</picture>
 
 My routine combines handling IT support tickets, assembling and maintaining desktop hardware, configuring Windows environments, and providing basic network support at Uniube with building web applications and internal tools.
 
@@ -39,9 +45,19 @@ My routine combines handling IT support tickets, assembling and maintaining desk
 - **How I build:** I pay attention to keyboard navigation, contrast, and `prefers-reduced-motion`, validate deliveries with unit and E2E tests, and work with AI agents separated by role (planning, implementation, and review), documenting decisions in Markdown.
 - **Languages:** Portuguese (native) · English (C1 / technical reading and conversation).
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-projects-light.svg" />
+  <img src="./assets/section-projects-light.svg" alt="02 · Projects — 4 real projects in official portfolio order" width="100%" />
+</picture>
 
-## `02` Projects
+<a href="https://p3dro236.dev/#projetos">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-overview-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-overview-en-light.svg" />
+    <img src="./assets/projects-overview-en-light.svg" alt="Visual overview of 4 real projects: 01 Tonebase, 02 Paula Miotto, 03 Bloco de Notas Vivo, 04 Chatbot de Tarefas" width="100%" />
+  </picture>
+</a>
 
 ### `01` Tonebase (MG Control) · *Live since 12/2026*
 
@@ -77,11 +93,17 @@ WhatsApp chatbot and REST API built independently in Node.js (ESM), Express v5, 
 
 > **About the portfolio (`p3dro236.dev`):** built with React 19, TypeScript, Vite 7, and Tailwind CSS v4 ([source code](https://github.com/P3dro236/portfolio)). Includes an interactive multi-agent workflow demo (*Atelier Kova*) executed as a **pre-programmed, deterministic local simulation with no real AI calls**.
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-en-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-stack-en-light.svg" />
+  <img src="./assets/section-stack-en-light.svg" alt="03 · What I use — Each technology tied to real context." width="100%" />
+</picture>
 
-## `03` What I use
-
-Each technology appears alongside the real context where I used it.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/domains-strip-en-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/domains-strip-en-light.svg" />
+  <img src="./assets/domains-strip-en-light.svg" alt="Visual matrix of 7 technical domains: Frontend, Backend, Database, Infrastructure, DevOps, Automation, and Artificial Intelligence" width="100%" />
+</picture>
 
 | Domain | Technologies and real context |
 | :--- | :--- |
@@ -93,13 +115,19 @@ Each technology appears alongside the real context where I used it.
 | `06` **Automation** | `Chrome DevTools (CDP) E2E`, `Vitest`, `Testing Library`, `node --test`, `curl` — 138 E2E tests on Paula Miotto's portfolio, unit/accessibility tests on `p3dro236.dev`, and 5 API test suites on *Chatbot de Tarefas*. |
 | `07` **Artificial Intelligence** | `Agentic AI (Antigravity & Claude)`, `Google Gemini API` — Role-separated agents (planning, implementation, and review) with decisions documented in Markdown; Structured Outputs and model fallback in *Chatbot de Tarefas*. |
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-contact-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-contact-light.svg" />
+  <img src="./assets/section-contact-light.svg" alt="04 · Contact — Open to internship or junior front-end roles." width="100%" />
+</picture>
 
-## `04` Contact
-
-**Let's talk?**
-
-I am open to internship or junior opportunities in front-end and web development, as well as technical conversations about interface architecture and AI-assisted engineering.
+<a href="https://p3dro236.dev/#contato">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-card-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contact-card-en-light.svg" />
+    <img src="./assets/contact-card-en-light.svg" alt="Let's talk? — Open to internship or junior opportunities in front-end and web development." width="100%" />
+  </picture>
+</a>
 
 - **Portfolio:** [p3dro236.dev](https://p3dro236.dev)
 - **Email:** [pedrohq236@gmail.com](mailto:pedrohq236@gmail.com)

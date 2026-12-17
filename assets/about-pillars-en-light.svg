@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 148" width="840" height="148" role="img">
+  <title>How I build — 3 core engineering pillars (Light)</title>
+  <defs>
+    <style>
+      @keyframes editorial-reveal {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes pillar-1 {
+        0%, 28% { opacity: 1; }
+        33%, 95% { opacity: 0.28; }
+        100% { opacity: 1; }
+      }
+      @keyframes pillar-2 {
+        0%, 28% { opacity: 0.28; }
+        33%, 61% { opacity: 1; }
+        66%, 100% { opacity: 0.28; }
+      }
+      @keyframes pillar-3 {
+        0%, 61% { opacity: 0.28; }
+        66%, 95% { opacity: 1; }
+        100% { opacity: 0.28; }
+      }
+      .pillar-enter-1 { animation: editorial-reveal 460ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .pillar-enter-2 { animation: editorial-reveal 460ms cubic-bezier(0.22, 1, 0.36, 1) 70ms both; }
+      .pillar-enter-3 { animation: editorial-reveal 460ms cubic-bezier(0.22, 1, 0.36, 1) 140ms both; }
+      .pillar-bar-1 { animation: pillar-1 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .pillar-bar-2 { animation: pillar-2 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .pillar-bar-3 { animation: pillar-3 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+          stroke-dashoffset: 0 !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="147" rx="8" fill="#ecece7" stroke="#cccdc7" stroke-width="1" />
+  <line x1="280" y1="18" x2="280" y2="130" stroke="#cccdc7" stroke-width="1" />
+  <line x1="560" y1="18" x2="560" y2="130" stroke="#cccdc7" stroke-width="1" />
+
+  <g class="pillar-enter-1">
+    <rect class="pillar-bar-1" x="24" y="20" width="24" height="2" rx="1" fill="#9a3412" />
+    <text x="24" y="40" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#9a3412">01</text>
+    <text x="24" y="61" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0e0f0e">Day-to-day problems</text>
+    <text x="24" y="84" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#464843">Bloco de Notas Vivo used by</text>
+    <text x="24" y="101" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#464843">around 5 coworkers to validate</text>
+    <text x="24" y="118" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#464843">data before SAP entry.</text>
+  </g>
+  <g class="pillar-enter-2">
+    <rect class="pillar-bar-2" x="304" y="20" width="24" height="2" rx="1" fill="#9a3412" />
+    <text x="304" y="40" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#9a3412">02</text>
+    <text x="304" y="61" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0e0f0e">Accessibility &amp; tests</text>
+    <text x="304" y="84" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#464843">Keyboard navigation, contrast,</text>
+    <text x="304" y="101" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#464843">reduced motion, and unit plus</text>
+    <text x="304" y="118" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#464843">end-to-end test suites.</text>
+  </g>
+  <g class="pillar-enter-3">
+    <rect class="pillar-bar-3" x="584" y="20" width="24" height="2" rx="1" fill="#9a3412" />
+    <text x="584" y="40" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#9a3412">03</text>
+    <text x="584" y="61" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0e0f0e">AI with process</text>
+    <text x="584" y="84" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#464843">Separate agents for planning,</text>
+    <text x="584" y="101" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#464843">building, and reviewing, with</text>
+    <text x="584" y="118" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#464843">decisions logged in Markdown.</text>
+  </g>
+</svg>

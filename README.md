@@ -25,11 +25,17 @@ Sou desenvolvedor front-end júnior em Uberaba, MG. Estudo Análise e Desenvolvi
   </a>
 </p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-sobre-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-sobre-light.svg" />
+  <img src="./assets/section-sobre-light.svg" alt="01 · Sobre — Trabalho com suporte de TI e desenvolvo para a web." width="100%" />
+</picture>
 
-## `01` Sobre
-
-**Trabalho com suporte de TI e desenvolvo para a web.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-pillars-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-pillars-light.svg" />
+  <img src="./assets/about-pillars-light.svg" alt="Três pilares de atuação: 01 Problemas do dia a dia (Bloco de Notas Vivo), 02 Acessibilidade e testes, 03 IA com processo" width="100%" />
+</picture>
 
 Minha rotina une atendimento de chamados de TI, montagem e manutenção preventiva de computadores, configuração de ambiente Windows e apoio básico em redes na Uniube ao desenvolvimento de aplicações web e ferramentas internas.
 
@@ -39,9 +45,19 @@ Minha rotina une atendimento de chamados de TI, montagem e manutenção preventi
 - **Como construo:** cuido de navegação por teclado, contraste e respeito a `prefers-reduced-motion`, valido entregas com testes unitários e E2E e utilizo agentes de IA com papéis separados (planejamento, implementação e revisão), registrando as decisões em Markdown.
 - **Idiomas:** Português (nativo) · Inglês (C1 / leitura técnica e conversação).
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-projetos-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-projetos-light.svg" />
+  <img src="./assets/section-projetos-light.svg" alt="02 · Projetos — 4 projetos reais na ordem oficial do portfólio" width="100%" />
+</picture>
 
-## `02` Projetos
+<a href="https://p3dro236.dev/#projetos">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-overview-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-overview-light.svg" />
+    <img src="./assets/projects-overview-light.svg" alt="Resumo visual dos 4 projetos reais: 01 Tonebase, 02 Paula Miotto, 03 Bloco de Notas Vivo, 04 Chatbot de Tarefas" width="100%" />
+  </picture>
+</a>
 
 ### `01` Tonebase (MG Control) · *No ar desde 12/2026*
 
@@ -77,11 +93,17 @@ Chatbot para WhatsApp e API REST desenvolvidos individualmente em Node.js (ESM),
 
 > **Sobre o portfólio (`p3dro236.dev`):** construído em React 19, TypeScript, Vite 7 e Tailwind CSS v4 ([código-fonte](https://github.com/P3dro236/portfolio)). Inclui uma demonstração interativa de fluxo multiagente (*Atelier Kova*) executada como **simulação local pré-programada e determinística, sem chamadas reais de IA**.
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-stack-light.svg" />
+  <img src="./assets/section-stack-light.svg" alt="03 · O que eu uso — Cada tecnologia ligada ao contexto real." width="100%" />
+</picture>
 
-## `03` O que eu uso
-
-Cada tecnologia aparece ligada ao contexto real em que foi usada.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/domains-strip-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/domains-strip-light.svg" />
+  <img src="./assets/domains-strip-light.svg" alt="Matriz visual dos 7 domínios técnicos: Frontend, Backend, Banco de Dados, Infraestrutura, DevOps, Automação e Inteligência Artificial" width="100%" />
+</picture>
 
 | Domínio | Tecnologias e contexto real |
 | :--- | :--- |
@@ -93,13 +115,19 @@ Cada tecnologia aparece ligada ao contexto real em que foi usada.
 | `06` **Automação** | `Chrome DevTools (CDP) E2E`, `Vitest`, `Testing Library`, `node --test`, `curl` — 138 testes E2E no portfólio Paula Miotto, testes unitários/acessibilidade em `p3dro236.dev` e 5 suítes de API no *Chatbot de Tarefas*. |
 | `07` **Inteligência Artificial** | `IA Agêntica (Antigravity & Claude)`, `Google Gemini API` — Agentes com papéis separados (planejamento, implementação e revisão) com registro em Markdown; Structured Outputs e fallback entre modelos no *Chatbot de Tarefas*. |
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-contato-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-contato-light.svg" />
+  <img src="./assets/section-contato-light.svg" alt="04 · Contato — Aberto a estágio ou posição júnior em front-end." width="100%" />
+</picture>
 
-## `04` Contato
-
-**Vamos conversar?**
-
-Estou aberto a oportunidades de estágio ou posição júnior em desenvolvimento front-end e web, além de conversas técnicas sobre arquitetura de interfaces e engenharia assistida por IA.
+<a href="https://p3dro236.dev/#contato">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contact-card-light.svg" />
+    <img src="./assets/contact-card-light.svg" alt="Vamos conversar? — Aberto a oportunidades de estágio ou posição júnior em front-end e desenvolvimento web." width="100%" />
+  </picture>
+</a>
 
 - **Portfólio:** [p3dro236.dev](https://p3dro236.dev)
 - **E-mail:** [pedrohq236@gmail.com](mailto:pedrohq236@gmail.com)

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 158" width="840" height="158" role="img">
+  <title>4 projetos reais na ordem oficial do portfólio (Dark)</title>
+  <defs>
+    <clipPath id="proj-clip-dark">
+      <rect x="0.5" y="0.5" width="839" height="157" rx="8" />
+    </clipPath>
+    <style>
+      @keyframes editorial-reveal {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes slot-1 { 0%, 21% { opacity: 1; } 25%, 96% { opacity: 0.25; } 100% { opacity: 1; } }
+      @keyframes slot-2 { 0%, 21% { opacity: 0.25; } 25%, 46% { opacity: 1; } 50%, 100% { opacity: 0.25; } }
+      @keyframes slot-3 { 0%, 46% { opacity: 0.25; } 50%, 71% { opacity: 1; } 75%, 100% { opacity: 0.25; } }
+      @keyframes slot-4 { 0%, 71% { opacity: 0.25; } 75%, 96% { opacity: 1; } 100% { opacity: 0.25; } }
+      .proj-enter-1 { animation: editorial-reveal 440ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .proj-enter-2 { animation: editorial-reveal 440ms cubic-bezier(0.22, 1, 0.36, 1) 50ms both; }
+      .proj-enter-3 { animation: editorial-reveal 440ms cubic-bezier(0.22, 1, 0.36, 1) 100ms both; }
+      .proj-enter-4 { animation: editorial-reveal 440ms cubic-bezier(0.22, 1, 0.36, 1) 150ms both; }
+      .proj-bar-1 { animation: slot-1 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .proj-bar-2 { animation: slot-2 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .proj-bar-3 { animation: slot-3 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .proj-bar-4 { animation: slot-4 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+          stroke-dashoffset: 0 !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="157" rx="8" fill="#0e0f0e" />
+  <g clip-path="url(#proj-clip-dark)">
+    <rect x="0" y="120" width="840" height="38" fill="#161816" />
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="157" rx="8" fill="none" stroke="#242624" stroke-width="1" />
+
+  <line x1="1" y1="120" x2="839" y2="120" stroke="#242624" stroke-width="1" />
+  <line x1="210" y1="16" x2="210" y2="142" stroke="#242624" stroke-width="1" />
+  <line x1="420" y1="16" x2="420" y2="142" stroke="#242624" stroke-width="1" />
+  <line x1="630" y1="16" x2="630" y2="142" stroke="#242624" stroke-width="1" />
+
+  <g class="proj-enter-1">
+    <rect class="proj-bar-1" x="18" y="16" width="36" height="2" rx="1" fill="#d96b43" />
+    <text x="18" y="36" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#d96b43">01</text>
+    <circle cx="190" cy="32.5" r="3" fill="#6faf84" />
+    <text x="18" y="61" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="17" font-weight="400" letter-spacing="-0.2" fill="#ecece7">Tonebase</text>
+    <text x="18" y="82" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#a8aba5">Plataforma NUX MG-300</text>
+    <text x="18" y="104" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#868a83">No ar desde 12/2026</text>
+    <text x="18" y="143" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#868a83">Monorepo · VPS · TOTP</text>
+  </g>
+  <g class="proj-enter-2">
+    <rect class="proj-bar-2" x="228" y="16" width="36" height="2" rx="1" fill="#d96b43" />
+    <text x="228" y="36" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#d96b43">02</text>
+    <circle cx="400" cy="32.5" r="3" fill="#6faf84" />
+    <text x="228" y="61" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="17" font-weight="400" letter-spacing="-0.2" fill="#ecece7">Paula Miotto</text>
+    <text x="228" y="82" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#a8aba5">Portfólio de moda</text>
+    <text x="228" y="104" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#868a83">Em produção · Vercel</text>
+    <text x="228" y="143" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#868a83">React 19 · 138 E2E</text>
+  </g>
+  <g class="proj-enter-3">
+    <rect class="proj-bar-3" x="438" y="16" width="36" height="2" rx="1" fill="#d96b43" />
+    <text x="438" y="36" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#d96b43">03</text>
+    <circle cx="610" cy="32.5" r="3" fill="#d96b43" />
+    <text x="438" y="61" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="400" letter-spacing="-0.2" fill="#ecece7">Bloco de Notas Vivo</text>
+    <text x="438" y="82" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#a8aba5">Validação pré-SAP</text>
+    <text x="438" y="104" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#868a83">Electron · ~5 colegas</text>
+    <text x="438" y="143" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#868a83">Electron · ViaCEP</text>
+  </g>
+  <g class="proj-enter-4">
+    <rect class="proj-bar-4" x="648" y="16" width="36" height="2" rx="1" fill="#d96b43" />
+    <text x="648" y="36" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#d96b43">04</text>
+    <circle cx="820" cy="32.5" r="3" fill="#d4a359" />
+    <text x="648" y="61" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="400" letter-spacing="-0.2" fill="#ecece7">Chatbot de Tarefas</text>
+    <text x="648" y="82" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#a8aba5">WhatsApp + Gemini API</text>
+    <text x="648" y="104" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#868a83">Local · Demo no site</text>
+    <text x="648" y="143" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#868a83">Node · Zod · Postgres</text>
+  </g>
+</svg>
