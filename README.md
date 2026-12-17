@@ -17,8 +17,8 @@ Sou desenvolvedor front-end júnior em Uberaba, MG. Estudo Análise e Desenvolvi
   <a href="https://linkedin.com/in/pedrogoncalves-dev">
     <img src="https://img.shields.io/badge/LinkedIn-pedrogoncalves--dev-161816?style=flat-square&amp;labelColor=0e0f0e" alt="LinkedIn de Pedro Henrique Gonçalves" />
   </a>
-  <a href="mailto:pedrohq236@gmail.com">
-    <img src="https://img.shields.io/badge/Email-pedrohq236%40gmail.com-161816?style=flat-square&amp;labelColor=0e0f0e" alt="Enviar e-mail para pedrohq236@gmail.com" />
+  <a href="mailto:contato@p3dro236.dev">
+    <img src="https://img.shields.io/badge/Email-contato%40p3dro236.dev-161816?style=flat-square&amp;labelColor=0e0f0e" alt="Enviar e-mail para contato@p3dro236.dev" />
   </a>
   <a href="https://github.com/P3dro236/portfolio">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio%20Repo-GitHub-161816?style=flat-square&amp;labelColor=0e0f0e" alt="Repositório do portfólio no GitHub" />
@@ -130,7 +130,7 @@ Chatbot para WhatsApp e API REST desenvolvidos individualmente em Node.js (ESM),
 </a>
 
 - **Portfólio:** [p3dro236.dev](https://p3dro236.dev)
-- **E-mail:** [pedrohq236@gmail.com](mailto:pedrohq236@gmail.com)
+- **E-mail:** [contato@p3dro236.dev](mailto:contato@p3dro236.dev)
 - **LinkedIn:** [linkedin.com/in/pedrogoncalves-dev](https://linkedin.com/in/pedrogoncalves-dev)
 - **Código-fonte do portfólio:** [github.com/P3dro236/portfolio](https://github.com/P3dro236/portfolio)
 

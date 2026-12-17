@@ -17,8 +17,8 @@ I am a junior front-end developer based in Uberaba, MG, Brazil. I study Systems 
   <a href="https://linkedin.com/in/pedrogoncalves-dev">
     <img src="https://img.shields.io/badge/LinkedIn-pedrogoncalves--dev-161816?style=flat-square&amp;labelColor=0e0f0e" alt="Pedro Henrique Gonçalves on LinkedIn" />
   </a>
-  <a href="mailto:pedrohq236@gmail.com">
-    <img src="https://img.shields.io/badge/Email-pedrohq236%40gmail.com-161816?style=flat-square&amp;labelColor=0e0f0e" alt="Email pedrohq236@gmail.com" />
+  <a href="mailto:contato@p3dro236.dev">
+    <img src="https://img.shields.io/badge/Email-contato%40p3dro236.dev-161816?style=flat-square&amp;labelColor=0e0f0e" alt="Email contato@p3dro236.dev" />
   </a>
   <a href="https://github.com/P3dro236/portfolio">
     <img src="https://img.shields.io/badge/Portfolio%20Repo-GitHub-161816?style=flat-square&amp;labelColor=0e0f0e" alt="Portfolio repository on GitHub" />
@@ -130,7 +130,7 @@ WhatsApp chatbot and REST API built independently in Node.js (ESM), Express v5, 
 </a>
 
 - **Portfolio:** [p3dro236.dev](https://p3dro236.dev)
-- **Email:** [pedrohq236@gmail.com](mailto:pedrohq236@gmail.com)
+- **Email:** [contato@p3dro236.dev](mailto:contato@p3dro236.dev)
 - **LinkedIn:** [linkedin.com/in/pedrogoncalves-dev](https://linkedin.com/in/pedrogoncalves-dev)
 - **Portfolio source code:** [github.com/P3dro236/portfolio](https://github.com/P3dro236/portfolio)
 
