@@ -5,173 +5,105 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-en-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-en-light.svg" />
-  <img src="./assets/header-en-light.svg" alt="Pedro Henrique Gonçalves — Learning Journey in Full-Stack and Agentic AI" width="100%" />
+  <img src="./assets/header-en-light.svg" alt="Pedro Henrique Gonçalves — Junior front-end developer in Uberaba, MG, Brazil (p3dro236.dev)" width="100%" />
 </picture>
 
-<br />
+I am a junior front-end developer based in Uberaba, MG, Brazil. I study Systems Analysis and Development (ADS) at Uniube (2nd semester) and work as an IT Support / Help Desk Apprentice. Across my projects, I build with React, Tailwind CSS, Node.js, and PostgreSQL.
 
 <p>
-  Developer continuously growing in the <strong>Full-Stack Web</strong> ecosystem. I have a strong foundation in <strong>JavaScript, Node.js, HTML5, and CSS</strong>, I am advancing my skills in <strong>React</strong>, I have built practical backend foundations in <strong>Java</strong>, and I am currently studying <strong>Agentic AI</strong> to build intelligent workflows and real-world applications.
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/pedro-gon%C3%A7alves-587010187/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-18181B?style=flat-square&amp;labelColor=4F46E5" alt="Pedro Henrique Gonçalves on LinkedIn" />
+  <a href="https://p3dro236.dev">
+    <img src="https://img.shields.io/badge/Portfolio-p3dro236.dev-d96b43?style=flat-square&amp;labelColor=0e0f0e" alt="Pedro Henrique Gonçalves Portfolio — p3dro236.dev" />
+  </a>
+  <a href="https://linkedin.com/in/pedrogoncalves-dev">
+    <img src="https://img.shields.io/badge/LinkedIn-pedrogoncalves--dev-161816?style=flat-square&amp;labelColor=0e0f0e" alt="Pedro Henrique Gonçalves on LinkedIn" />
   </a>
   <a href="mailto:pedrohq236@gmail.com">
-    <img src="https://img.shields.io/badge/Email-pedrohq236%40gmail.com-18181B?style=flat-square&amp;labelColor=4F46E5" alt="Email pedrohq236@gmail.com" />
+    <img src="https://img.shields.io/badge/Email-pedrohq236%40gmail.com-161816?style=flat-square&amp;labelColor=0e0f0e" alt="Email pedrohq236@gmail.com" />
   </a>
-  <!-- Once your portfolio site is live, wrap this badge in <a href="https://your-site.dev">...</a> and update the text to "Live" -->
-  <img src="https://img.shields.io/badge/Portfolio-Coming%20soon-18181B?style=flat-square&amp;labelColor=3F3F46" alt="Personal Portfolio — Coming soon" />
+  <a href="https://github.com/P3dro236/portfolio">
+    <img src="https://img.shields.io/badge/Portfolio%20Repo-GitHub-161816?style=flat-square&amp;labelColor=0e0f0e" alt="Portfolio repository on GitHub" />
+  </a>
 </p>
 
-<br />
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img src="./assets/divider-light.svg" alt="" width="100%" />
-</picture>
+## `01` About
 
-## Learning Journey
+**I work in IT support and build for the web.**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-en-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/journey-en-light.svg" />
-  <img src="./assets/journey-en-light.svg" alt="Learning Journey: 01 JS and Node.js (Advanced), 02 React (Active practice), 03 Java (Applied project), 04 Agentic AI (Studying now)" width="100%" />
-</picture>
+My routine combines handling IT support tickets, assembling and maintaining desktop hardware, configuring Windows environments, and providing basic network support at Uniube with building web applications and internal tools.
 
-<p>
-  <strong>Current focus:</strong> combining my JavaScript and Node.js foundation with modern <strong>React</strong> interfaces, exploring <strong>autonomous agent patterns and Tool Use</strong> in Agentic AI, and building my upcoming <strong>personal portfolio website</strong>.
-</p>
+- **Education:** Associate Degree in Systems Analysis and Development (ADS) at Uniube (`02/2026 – expected 06/2028`, 2nd semester, in-person evening classes).
+- **Current role:** IT Support / Help Desk Apprentice at Uniube (`10/2026 – present`).
+- **Previous experience (Vivo CenterCell):** I built the *Bloco de Notas Vivo* Electron desktop app to validate customer and device data before SAP entry, adopted by around 5 coworkers and kept in daily use after I left.
+- **How I build:** I pay attention to keyboard navigation, contrast, and `prefers-reduced-motion`, validate deliveries with unit and E2E tests, and work with AI agents separated by role (planning, implementation, and review), documenting decisions in Markdown.
+- **Languages:** Portuguese (native) · English (C1 / technical reading and conversation).
 
-<br />
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img src="./assets/divider-light.svg" alt="" width="100%" />
-</picture>
+## `02` Projects
 
-## Featured Projects
+### `01` Tonebase (MG Control) · *Live since 12/2026*
 
-<!--
-  Customization tip:
-  1. The cards below were written from each repository's README and source code.
-  2. To display animated GIF previews, save them under ./assets/previews/ and uncomment the <img> line in each card.
--->
+Web and desktop platform for controlling and managing the NUX MG-300 guitar multi-effects unit. I structured the monorepo, ran tests on the physical hardware, configured the Linux VPS over SSH, implemented TOTP authentication, and separated the restricted admin panel from the public area in a controlled staging and production workflow.
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/P3dro236/ChatBot-Tarefas">ChatBot-Tarefas</a></h3>
-      <!-- <p><img src="./assets/previews/chatbot-tarefas.gif" alt="ChatBot-Tarefas preview" width="100%" /></p> -->
-      <p>WhatsApp study assistant that understands natural-language messages with <strong>Google Gemini</strong>, extracts assignment details, and stores each user's tasks in PostgreSQL.</p>
-      <p><strong>Highlights:</strong> conversation memory to ask for missing details, automatic model fallback, Zod-validated Express API, and <code>node --test</code> test suite.</p>
-      <p><code>Node.js</code> <code>Gemini API</code> <code>PostgreSQL</code> <code>Express</code> <code>Zod</code></p>
-      <p><a href="https://github.com/P3dro236/ChatBot-Tarefas">View repository →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/P3dro236/MG300-WEBAPP">MG300 Web Controller</a></h3>
-      <!-- <p><img src="./assets/previews/mg300-webapp.gif" alt="MG300 Web Controller preview" width="100%" /></p> -->
-      <p>Full-stack web controller for the <strong>NUX MG-300</strong> pedalboard, connected to a computer via USB. Edit tones in the browser and control the unit from a phone on the same Wi-Fi network using QR Code pairing.</p>
-      <p><strong>Highlights:</strong> 10-block editor and preset management, real-time WebSocket sync, and mobile access with explicit approval.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>Fastify</code> <code>USB-MIDI</code></p>
-      <p><a href="https://github.com/P3dro236/MG300-WEBAPP">View repository →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ovini8894/AstroLab">AstroLab</a></h3>
-      <!-- <p><img src="./assets/previews/astrolab.gif" alt="AstroLab preview" width="100%" /></p> -->
-      <p>Team-built 3D <strong>Unity</strong> game where the player restores an abandoned lunar base through missions that manage oxygen, battery, and spare parts.</p>
-      <p><strong>My part:</strong> mission rules and economy, save/load during EVA, victory checklist, repair effects, world markers, and EditMode tests for the core.</p>
-      <p><code>C#</code> <code>Unity</code> <code>URP</code> <code>Teamwork</code></p>
-      <p><a href="https://github.com/Ovini8894/AstroLab">View repository →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/P3dro236/simpleCRUD">simpleCRUD</a></h3>
-      <!-- <p><img src="./assets/previews/simplecrud.gif" alt="simpleCRUD preview" width="100%" /></p> -->
-      <p>Simple REST API in <strong>Java</strong> with Spring Boot to create, list, update, and delete users, persisting data in PostgreSQL.</p>
-      <p><strong>Key takeaway:</strong> layered architecture (controller, service, repository), Spring Data JPA, and first steps in the Java ecosystem.</p>
-      <p><code>Java</code> <code>Spring Boot</code> <code>JPA</code> <code>PostgreSQL</code></p>
-      <p><a href="https://github.com/P3dro236/simpleCRUD">View repository →</a></p>
-    </td>
-  </tr>
-</table>
+`Monorepo` · `Linux VPS / SSH` · `TOTP` · `MIDI Hardware` · `Agentic AI`
 
-<p>
-  <strong>Up next · Personal Website &amp; Portfolio (in planning):</strong> a dedicated space to showcase my learning journey, interactive React projects, and upcoming Agentic AI experiments on a custom domain.
-</p>
+**Links:** [Live site (`tonebase.tech`)](https://tonebase.tech) · *Private code / internal use*
 
-<br />
+### `02` Paula Miotto Portfolio · *In production · Vercel*
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img src="./assets/divider-light.svg" alt="" width="100%" />
-</picture>
+Responsive editorial portfolio built for a real fashion client using React 19, Vite, and Tailwind CSS v4. I implemented reusable components, a `focus trap`, `prefers-reduced-motion` support, and validation with 138 E2E tests via Chrome DevTools (CDP).
 
-## Tech Stack
+`React 19` · `Vite` · `Tailwind CSS v4` · `Accessibility` · `E2E (CDP)`
 
-<p>
-  <strong>Core Web &amp; Backend</strong><br />
-  <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&amp;logo=javascript&amp;logoColor=818CF8" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&amp;logo=nodedotjs&amp;logoColor=818CF8" alt="Node.js" />
-  <img src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&amp;logo=html5&amp;logoColor=818CF8" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS-18181B?style=flat-square&amp;logo=css&amp;logoColor=818CF8" alt="CSS" />
-  <img src="https://img.shields.io/badge/Express-18181B?style=flat-square&amp;logo=express&amp;logoColor=818CF8" alt="Express" />
-  <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&amp;logo=postgresql&amp;logoColor=818CF8" alt="PostgreSQL" />
-</p>
+**Links:** [Live site (`Vercel`)](https://paulamiotto.vercel.app/) · [Repository (`P3dro236/PaulaM_Portifolio`)](https://github.com/P3dro236/PaulaM_Portifolio)
 
-<p>
-  <strong>Evolving &amp; Cross-Stack</strong><br />
-  <img src="https://img.shields.io/badge/React-18181B?style=flat-square&amp;logo=react&amp;logoColor=818CF8" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-18181B?style=flat-square&amp;logo=tailwindcss&amp;logoColor=818CF8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Java-18181B?style=flat-square&amp;logo=openjdk&amp;logoColor=818CF8" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-18181B?style=flat-square&amp;logo=springboot&amp;logoColor=818CF8" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Unity%20(C%23)-18181B?style=flat-square&amp;logo=unity&amp;logoColor=818CF8" alt="Unity (C#)" />
-</p>
+### `03` Bloco de Notas Vivo · *Electron desktop app · ~5 coworkers*
 
-<p>
-  <strong>Exploring &amp; Tools</strong><br />
-  <img src="https://img.shields.io/badge/Agentic%20AI-4F46E5?style=flat-square" alt="Agentic AI" />
-  <img src="https://img.shields.io/badge/Gemini%20API-18181B?style=flat-square&amp;logo=googlegemini&amp;logoColor=818CF8" alt="Gemini API" />
-  <img src="https://img.shields.io/badge/Git-18181B?style=flat-square&amp;logo=git&amp;logoColor=818CF8" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&amp;logo=github&amp;logoColor=818CF8" alt="GitHub" />
-</p>
+Electron desktop application created during store operations to validate Brazilian tax IDs (CPF), postal codes (CEP), IMEI, ICCID, and EID before SAP entry, integrated with the ViaCEP API. Adopted by around 5 coworkers at Vivo (CenterCell) and kept in use after I left. The public demo in my portfolio runs in the browser using **100% fictional data** (no real customer data or SAP screens).
 
-<br />
+`Electron` · `JavaScript` · `HTML5 / CSS3` · `Bootstrap 5` · `jQuery` · `ViaCEP`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img src="./assets/divider-light.svg" alt="" width="100%" />
-</picture>
+**Links:** [Interactive portfolio demo (fictional data)](https://p3dro236.dev/#projetos) · *Private code / internal use*
 
-## GitHub Activity
+### `04` Chatbot de Tarefas · *Local environment · Interactive portfolio demo*
 
-<table width="100%">
-  <tr>
-    <td width="46%" align="center" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=P3dro236&amp;layout=compact&amp;langs_count=6&amp;hide_border=false&amp;border_radius=10&amp;locale=en&amp;bg_color=0d1117&amp;border_color=21262d&amp;title_color=818cf8&amp;icon_color=6366f1&amp;text_color=c9d1d9&amp;ring_color=6366f1" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=P3dro236&amp;layout=compact&amp;langs_count=6&amp;hide_border=false&amp;border_radius=10&amp;locale=en&amp;bg_color=ffffff&amp;border_color=e2e8f0&amp;title_color=4f46e5&amp;icon_color=4f46e5&amp;text_color=334155&amp;ring_color=4f46e5" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=P3dro236&amp;layout=compact&amp;langs_count=6&amp;hide_border=false&amp;border_radius=10&amp;locale=en&amp;bg_color=ffffff&amp;border_color=e2e8f0&amp;title_color=4f46e5&amp;icon_color=4f46e5&amp;text_color=334155&amp;ring_color=4f46e5" alt="P3dro236 Top Languages" width="100%" />
-      </picture>
-    </td>
-    <td width="54%" align="center" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=P3dro236&amp;border_radius=10&amp;locale=en&amp;background=0D1117&amp;border=21262D&amp;stroke=21262D&amp;ring=6366F1&amp;fire=818CF8&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=818CF8&amp;sideLabels=8B949E&amp;dates=6E7681" />
-        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=P3dro236&amp;border_radius=10&amp;locale=en&amp;background=FFFFFF&amp;border=E2E8F0&amp;stroke=E2E8F0&amp;ring=4F46E5&amp;fire=4F46E5&amp;currStreakNum=0F172A&amp;sideNums=0F172A&amp;currStreakLabel=4F46E5&amp;sideLabels=475569&amp;dates=64748B" />
-        <img src="https://streak-stats.demolab.com?user=P3dro236&amp;border_radius=10&amp;locale=en&amp;background=FFFFFF&amp;border=E2E8F0&amp;stroke=E2E8F0&amp;ring=4F46E5&amp;fire=4F46E5&amp;currStreakNum=0F172A&amp;sideNums=0F172A&amp;currStreakLabel=4F46E5&amp;sideLabels=475569&amp;dates=64748B" alt="P3dro236 GitHub Contribution Streak" width="100%" />
-      </picture>
-    </td>
-  </tr>
-</table>
+WhatsApp chatbot and REST API built independently in Node.js (ESM), Express v5, Zod validation, Google Gemini API (Structured Outputs and automatic model fallback), and PostgreSQL (parameterized queries, transactions, `NOT NULL` constraints, and 5 suites in `node --test`) to organize university coursework in a local environment. My portfolio includes a local interactive demo (without real Gemini API calls) reproducing routing, multi-turn memory, and the backend flow.
 
-<br />
+`Node.js (ESM)` · `Express v5` · `PostgreSQL` · `Zod` · `Gemini API` · `WhatsApp`
 
-<p align="center">
-  <sub>Pedro Henrique Gonçalves · Continuous learning, one commit at a time.</sub>
-</p>
+**Links:** [Repository (`P3dro236/ChatBot-Tarefas`)](https://github.com/P3dro236/ChatBot-Tarefas) · [Portfolio demo](https://p3dro236.dev/#projetos)
+
+> **About the portfolio (`p3dro236.dev`):** built with React 19, TypeScript, Vite 7, and Tailwind CSS v4 ([source code](https://github.com/P3dro236/portfolio)). Includes an interactive multi-agent workflow demo (*Atelier Kova*) executed as a **pre-programmed, deterministic local simulation with no real AI calls**.
+
+---
+
+## `03` What I use
+
+Each technology appears alongside the real context where I used it.
+
+| Domain | Technologies and real context |
+| :--- | :--- |
+| `01` **Frontend** | `React 19`, `Vite`, `JavaScript (ES6+)`, `HTML5 / CSS3`, `Tailwind CSS v4`, `Bootstrap 5`, `TypeScript` *(learning)* — Production portfolios (`p3dro236.dev` and Paula Miotto), Electron desktop app (*Bloco de Notas Vivo*), and responsive interfaces focused on keyboard access and contrast. |
+| `02` **Backend** | `Node.js (ESM)`, `Express v5`, `Zod`, `REST APIs`, `ViaCEP` — Local *Chatbot de Tarefas* with responsibility-based REST routes, explicit input validation, and postal code lookup in *Bloco de Notas Vivo*. |
+| `03` **Database** | `PostgreSQL`, `Parameterized queries` — Relational modeling, CRUD operations, transactions, `NOT NULL` constraints, and SQL injection prevention in *Chatbot de Tarefas*. |
+| `04` **Infrastructure** | `Linux VPS & SSH`, `Help Desk / Windows & Networking`, `Docker & Docker Compose` *(learning)* — Server and environment setup for *Tonebase (MG Control)*; IT ticket support, preventive hardware maintenance, Windows setup, and basic switch support at Uniube. |
+| `05` **DevOps** | `Git & GitHub`, `GitHub Actions`, `GitHub Pages`, `Vercel`, `Staging & Production with TOTP` — CI/CD for `p3dro236.dev` on GitHub Pages, continuous deployment of Paula Miotto's portfolio on Vercel, and controlled release flow with a restricted admin portal on *Tonebase*. |
+| `06` **Automation** | `Chrome DevTools (CDP) E2E`, `Vitest`, `Testing Library`, `node --test`, `curl` — 138 E2E tests on Paula Miotto's portfolio, unit/accessibility tests on `p3dro236.dev`, and 5 API test suites on *Chatbot de Tarefas*. |
+| `07` **Artificial Intelligence** | `Agentic AI (Antigravity & Claude)`, `Google Gemini API` — Role-separated agents (planning, implementation, and review) with decisions documented in Markdown; Structured Outputs and model fallback in *Chatbot de Tarefas*. |
+
+---
+
+## `04` Contact
+
+**Let's talk?**
+
+I am open to internship or junior opportunities in front-end and web development, as well as technical conversations about interface architecture and AI-assisted engineering.
+
+- **Portfolio:** [p3dro236.dev](https://p3dro236.dev)
+- **Email:** [pedrohq236@gmail.com](mailto:pedrohq236@gmail.com)
+- **LinkedIn:** [linkedin.com/in/pedrogoncalves-dev](https://linkedin.com/in/pedrogoncalves-dev)
+- **Portfolio source code:** [github.com/P3dro236/portfolio](https://github.com/P3dro236/portfolio)
+
+<p align="center"><sub>Pedro Henrique Gonçalves · Uberaba, MG, Brazil · p3dro236.dev</sub></p>
